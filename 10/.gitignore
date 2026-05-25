@@ -1,0 +1,19 @@
+# AWS credentials and sensitive files - DO NOT COMMIT
+.aws/
+*.credentials
+
+# Environment files
+.env
+.env.*
+
+# Node
+node_modules/
+
+# Java
+backend/target/
+
+# Serverless
+services/.serverless/
+
+# Frontend build
+frontend/dist/
